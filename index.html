@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Products</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Products</h1>
+
+  <div class="search">
+    <input type="text" id="searchId" placeholder="Введите ID продукта">
+    <button id="searchBtn">Поиск</button>
+  </div>
+
+  <p id="message"></p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Title</th>
+        <th>Price</th>
+        <th>Status</th>
+        <th>Image</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody id="productsBody"></tbody>
+  </table>
+
+  <script src="main.js"></script>
+</body>
+</html>
